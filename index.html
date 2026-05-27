@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>夜とカフェオレの日記帳</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="hero" aria-label="アプリのタイトル">
+      <div class="moon" aria-hidden="true"></div>
+      <p class="label">Night Diary</p>
+      <h1>夜ひといき日記帳</h1>
+      <p class="lead">今日の気持ちを、眠る前に少しだけ残すメモ帳です。</p>
+    </section>
+
+    <section class="memo-panel" aria-label="メモ入力エリア">
+      <div class="form-row">
+        <label for="memoTitle">タイトル</label>
+        <input type="text" id="memoTitle" placeholder="例：静かな夜のこと">
+      </div>
+
+      <div class="form-row">
+        <label for="memoText">日記メモ</label>
+        <textarea id="memoText" placeholder="カフェオレを飲みながら、今日あったことを書く..."></textarea>
+      </div>
+
+      <div class="button-row">
+        <button type="button" id="saveBtn">保存する</button>
+        <button type="button" id="clearBtn" class="secondary">入力を消す</button>
+        <button type="button" id="deleteAllBtn" class="danger">全て削除</button>
+      </div>
+
+      <p id="message" class="message" aria-live="polite"></p>
+    </section>
+
+    <section class="memo-list-area" aria-label="保存したメモ一覧">
+      <div class="section-title">
+        <h2>保存した日記</h2>
+        <p><span id="memoCount">0</span>件</p>
+      </div>
+
+      <div id="memoList" class="memo-list"></div>
+    </section>
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
