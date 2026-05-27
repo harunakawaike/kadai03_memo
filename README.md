@@ -7,7 +7,7 @@
 - localStorageを使っているため、ページを再読み込みしても保存した日記が残る。
 
 ## ③アプリのデプロイURL
-デプロイしている場合はURLを記入（任意）
+https://harunakawaike.github.io/kadai03_memo/
 
 ## ④アプリのログイン用IDまたはPassword（ある場合）
 - ID: ー
