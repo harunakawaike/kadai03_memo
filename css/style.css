@@ -1,0 +1,275 @@
+* {
+  box-sizing: border-box;
+}
+
+/*ページ全体の設定*/
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #f8efe3;
+  font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+  background:
+    radial-gradient(circle at 18% 12%, rgba(246, 222, 178, 0.18), transparent 26%),
+    linear-gradient(135deg, #171528 0%, #2b2130 48%, #6f5544 100%);
+}
+
+/*アプリ全体の横幅*/
+.app {
+  width: min(960px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+/*タイトルエリアのデザイン　背景、角丸、影、余白などの設定*/
+.hero {
+  position: relative;
+  min-height: 230px;
+  padding: 48px 40px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 245, 225, 0.22);
+  border-radius: 8px;
+  background:
+    linear-gradient(rgba(20, 17, 34, 0.45), rgba(20, 17, 34, 0.64)),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.03) 0 1px, transparent 1px 14px),
+    #21192d;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.32);
+}
+
+/*月の飾り*/
+.moon {
+  position: absolute;
+  right: 44px;
+  top: 38px;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  background: #f8dfad;
+  box-shadow: 0 0 36px rgba(248, 223, 173, 0.45);
+}
+
+/*月の上にもう一つ丸を重ねて三日月の形に*/
+.moon::after {
+  content: "";
+  position: absolute;
+  left: 22px;
+  top: 10px;
+  width: 92px;
+  height: 92px;
+  border-radius: 50%;
+  background: #21192d;
+}
+
+.label {
+  margin: 0 0 10px;
+  color: #d7b98f;
+  font-size: 13px;
+  letter-spacing: 0;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  max-width: 680px;
+  margin-bottom: 14px;
+  font-size: 42px;
+  line-height: 1.25;
+}
+
+.lead {
+  max-width: 560px;
+  margin-bottom: 0;
+  color: #ead8c1;
+  line-height: 1.8;
+}
+
+.memo-panel,
+.memo-list-area {
+  margin-top: 24px;
+  padding: 28px;
+  border: 1px solid rgba(255, 245, 225, 0.2);
+  border-radius: 8px;
+  background: rgba(255, 248, 237, 0.11);
+  backdrop-filter: blur(14px);
+}
+
+.form-row {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 8px;
+  color: #f5ddbd;
+  font-weight: 700;
+}
+
+/*タイトル入力欄と日記本文欄の見た目*/
+input,
+textarea {
+  width: 100%;
+  border: 1px solid rgba(255, 245, 225, 0.25);
+  border-radius: 8px;
+  padding: 14px 16px;
+  color: #2a1c18;
+  font-size: 16px;
+  background: #fff7ec;
+  outline: none;
+}
+
+textarea {
+  min-height: 170px;
+  resize: vertical;
+  line-height: 1.7;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #e5bd7a;
+  box-shadow: 0 0 0 3px rgba(229, 189, 122, 0.24);
+}
+
+.button-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/*ボタンの基本デザイン*/
+button {
+  min-height: 44px;
+  border: 0;
+  border-radius: 8px;
+  padding: 0 18px;
+  color: #261914;
+  font-weight: 700;
+  cursor: pointer;
+  background: #e8c083;
+}
+
+button:hover {
+  filter: brightness(1.07);
+}
+
+/*普通のボタンとは違う色にしたいボタン用*/
+button.secondary {
+  color: #fff2df;
+  background: #5c4a58;
+}
+
+button.danger {
+  color: #fff2df;
+  background: #8a3f45;
+}
+
+.message {
+  min-height: 24px;
+  margin: 16px 0 0;
+  color: #f5ddbd;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.section-title h2 {
+  margin-bottom: 0;
+  font-size: 24px;
+}
+
+.section-title p {
+  margin-bottom: 0;
+  color: #d7b98f;
+}
+
+.memo-list {
+  display: grid;
+  gap: 14px;
+}
+
+/*保存された日記１件分のカードデザイン*/
+.memo-card {
+  padding: 18px;
+  border: 1px solid rgba(255, 245, 225, 0.22);
+  border-radius: 8px;
+  color: #2a1c18;
+  background: #fff7ec;
+}
+
+.memo-card h3 {
+  margin: 0 0 8px;
+  font-size: 20px;
+  line-height: 1.4;
+}
+
+.memo-card time {
+  display: block;
+  margin-bottom: 12px;
+  color: #80614f;
+  font-size: 13px;
+}
+
+.memo-card p {
+  margin-bottom: 16px;
+  white-space: pre-wrap;
+  line-height: 1.7;
+}
+
+.memo-card button {
+  min-height: 38px;
+  color: #fff2df;
+  background: #4f4050;
+}
+
+.empty {
+  margin: 0;
+  padding: 20px;
+  border: 1px dashed rgba(255, 245, 225, 0.3);
+  border-radius: 8px;
+  color: #ead8c1;
+  text-align: center;
+}
+
+/*スマホサイズ用のCSS*/
+@media (max-width: 640px) {
+  .app {
+    width: min(100% - 20px, 960px);
+    padding: 20px 0;
+  }
+
+  .hero,
+  .memo-panel,
+  .memo-list-area {
+    padding: 22px;
+  }
+
+  .moon {
+    right: 22px;
+    top: 22px;
+    width: 62px;
+    height: 62px;
+  }
+
+  .moon::after {
+    width: 62px;
+    height: 62px;
+    left: 15px;
+    top: 7px;
+  }
+
+  h1 {
+    padding-right: 70px;
+    font-size: 30px;
+  }
+
+  .button-row button {
+    width: 100%;
+  }
+}
